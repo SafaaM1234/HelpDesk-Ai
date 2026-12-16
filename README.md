@@ -7,7 +7,7 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
 ![AI](https://img.shields.io/badge/AI-RAG%20%26%20Machine%20Learning-8B5CF6)
-![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+
 
 ## Présentation
 
