@@ -1,4 +1,13 @@
-# HelpDesk IA
+
+<div align="right">
+
+🌐 [🇫🇷 Français](README.md) | [🇬🇧 English](README.en.md)
+
+</div>
+
+<div align="center">
+    
+# HelpDesk AI
 
 **Plateforme intelligente de gestion des tickets et d'assistance au support client**
 
@@ -11,7 +20,7 @@
 
 ## Présentation
 
-HelpDesk IA est une plateforme de support client multi-organisation qui combine la gestion des tickets, le Machine Learning et l'intelligence artificielle générative afin d'assister les agents dans le traitement des demandes clients.
+HelpDesk AI est une plateforme de support client multi-organisation qui combine la gestion des tickets, le Machine Learning et l'intelligence artificielle générative afin d'assister les agents dans le traitement des demandes clients.
 
 L'application permet aux organisations de centraliser leurs connaissances documentaires, de classifier automatiquement les tickets et de générer des propositions de réponse contextualisées à partir de leurs propres documents.
 
