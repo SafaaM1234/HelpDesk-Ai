@@ -216,7 +216,7 @@ HelpDesk-IA/
 ### 1. Cloner le dépôt
 
 ```powershell
-git clone https://github.com/Marwa-Maqsoudi/HelpDesk-IA.git
+git clone https://github.com/SafaaM1234/HelpDesk-Ai.git
 cd HelpDesk-IA
 ```
 
@@ -373,7 +373,7 @@ python -m uvicorn app.main:app --reload
 
 ## Intelligence artificielle
 
-HelpDesk IA combine trois approches complémentaires.
+HelpDesk AI combine trois approches complémentaires.
 
 ### Machine Learning
 
@@ -549,4 +549,4 @@ La validation complète de bout en bout du backend reste à réaliser.
 
 ---
 
-HelpDesk IA — Une approche intelligente, collaborative et responsable du support client.
+HelpDesk AI — Une approche intelligente, collaborative et responsable du support client.
