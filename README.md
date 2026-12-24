@@ -217,7 +217,7 @@ HelpDesk-IA/
 
 ```powershell
 git clone https://github.com/SafaaM1234/HelpDesk-Ai.git
-cd HelpDesk-IA
+cd HelpDesk-Ai
 ```
 
 ### 2. Créer un environnement virtuel
