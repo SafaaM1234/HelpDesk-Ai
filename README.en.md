@@ -167,6 +167,8 @@ The backend is based on a layered architecture that separates responsibilities a
 | Containerization | Docker, Docker Compose |
 | Version control | Git, GitHub |
 
+</div>
+
 ## Project structure
 
 ```text
@@ -202,6 +204,8 @@ HelpDesk-IA/
 ├── requirements-ai.txt
 └── README.md
 ```
+
+<div align="center">
 
 ## Installation and configuration
 
