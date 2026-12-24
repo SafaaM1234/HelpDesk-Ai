@@ -166,6 +166,8 @@ Le backend repose sur une architecture en couches permettant de séparer les res
 | Conteneurisation | Docker, Docker Compose |
 | Versionnement | Git, GitHub |
 
+</div>
+
 ## Structure du projet
 
 ```text
@@ -202,6 +204,8 @@ HelpDesk-IA/
 └── README.md
 ```
 
+<div align="center">
+    
 ## Installation et configuration
 
 ### Prérequis
