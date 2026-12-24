@@ -217,8 +217,8 @@ HelpDesk-IA/
 ### 1. Clone the repository
 
 ```powershell
-git clone https://github.com/Marwa-Maqsoudi/HelpDesk-IA.git
-cd HelpDesk-IA
+git clone https://github.com/SafaaM1234/HelpDesk-Ai.git
+cd HelpDesk-Ai
 ```
 
 ### 2. Create a virtual environment
